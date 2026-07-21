@@ -1,0 +1,16 @@
+{
+  "folders": [
+	{
+		"path": "../../../Users/Arjuna Sandya/Desktop/html"
+	},
+	{
+		"path": "../../../Users/Arjuna Sandya/Desktop/css"
+	},
+	{
+		"path": "."
+	}
+],
+  "settings": {
+    "liveServer.settings.multiRootWorkspaceName": "html"
+  }
+}
