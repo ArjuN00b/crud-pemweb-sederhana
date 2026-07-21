@@ -3,6 +3,7 @@
 Sebuah aplikasi web sederhana berbasis PHP murni (Native) untuk mengelola data menggunakan operasi CRUD (Create, Read, Update, Delete). Repositori ini dibuat sebagai pemenuhan Tugas Pemrograman Web.
 
 ## 👤 Identitas Penulis
+- **Nama:** Arjuna Sandya Raissa Naryama
 - **NPM:** 24081010119
 - **Mata Kuliah:** Pemrograman Web
 
